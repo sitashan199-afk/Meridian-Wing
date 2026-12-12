@@ -1,0 +1,785 @@
+fileFormatVersion: 2
+guid: fc25533fcbbe4ee44b99790645f06d31
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2227294742669426013
+    second: download (1)_0
+  - first:
+      213: -8598462840186298345
+    second: download (1)_1
+  - first:
+      213: -8238929650393760733
+    second: download (1)_2
+  - first:
+      213: 5915957280351852439
+    second: download (1)_3
+  - first:
+      213: -7738808229855007252
+    second: download (1)_4
+  - first:
+      213: -304593465635478940
+    second: download (1)_5
+  - first:
+      213: -6169810434755283485
+    second: download (1)_6
+  - first:
+      213: -1023261430536304328
+    second: download (1)_7
+  - first:
+      213: 6004659986123945268
+    second: download (1)_8
+  - first:
+      213: -1909105748165594714
+    second: download (1)_9
+  - first:
+      213: -7026800987844605360
+    second: download (1)_10
+  - first:
+      213: -5338520308231926317
+    second: download (1)_11
+  - first:
+      213: -7559427475116440570
+    second: download (1)_12
+  - first:
+      213: -8706734969265815192
+    second: download (1)_13
+  - first:
+      213: -7240423272049552229
+    second: download (1)_14
+  - first:
+      213: 2398479162738708093
+    second: download (1)_15
+  - first:
+      213: -4714956886019734673
+    second: download (1)_16
+  - first:
+      213: 721895777457349781
+    second: download (1)_17
+  - first:
+      213: -5309114216507459895
+    second: download (1)_18
+  - first:
+      213: -3980404375935084660
+    second: download (1)_19
+  - first:
+      213: 1669033377841458879
+    second: download (1)_20
+  - first:
+      213: 5836413731346995793
+    second: download (1)_21
+  - first:
+      213: 8507468086105922520
+    second: download (1)_22
+  - first:
+      213: 1573848638261310724
+    second: download (1)_23
+  - first:
+      213: -6583707089218958566
+    second: download (1)_24
+  - first:
+      213: 7443858963466489767
+    second: download (1)_25
+  - first:
+      213: 8888927883324370204
+    second: download (1)_26
+  - first:
+      213: -2018581728987914374
+    second: download (1)_27
+  - first:
+      213: -6914055316968646717
+    second: download (1)_28
+  - first:
+      213: -1099498129438358294
+    second: download (1)_29
+  - first:
+      213: 2077427229347465616
+    second: download (1)_30
+  - first:
+      213: -7757067121893007883
+    second: download (1)_31
+  - first:
+      213: 4415256938115495533
+    second: download (1)_32
+  - first:
+      213: 4071632169615510470
+    second: download (1)_33
+  - first:
+      213: -1775139596046299104
+    second: download (1)_34
+  - first:
+      213: -1603612914290556975
+    second: download (1)_35
+  - first:
+      213: -5699755545743739491
+    second: download (1)_36
+  - first:
+      213: 5492954864839262029
+    second: download (1)_37
+  - first:
+      213: -7924639103498114072
+    second: download (1)_38
+  - first:
+      213: -6628641801022856491
+    second: download (1)_39
+  - first:
+      213: -7408118797875252897
+    second: download (1)_40
+  - first:
+      213: -2533348428308090644
+    second: download (1)_41
+  - first:
+      213: -6532922083945876153
+    second: download (1)_42
+  - first:
+      213: 7196916060906377172
+    second: download (1)_43
+  - first:
+      213: 1311966196999465581
+    second: download (1)_44
+  - first:
+      213: 6817457637903150962
+    second: download (1)_45
+  - first:
+      213: -2103415638275173418
+    second: download (1)_46
+  - first:
+      213: 491953481825694156
+    second: download (1)_47
+  - first:
+      213: -7503280014295386471
+    second: download (1)_48
+  - first:
+      213: 3959223319162526020
+    second: download (1)_49
+  - first:
+      213: 7574742696911138567
+    second: download (1)_50
+  - first:
+      213: 4202477962858916647
+    second: download (1)_51
+  - first:
+      213: -5263863292506822156
+    second: download (1)_52
+  - first:
+      213: -9046393657295759406
+    second: download (1)_53
+  - first:
+      213: -5399093707150100463
+    second: download (1)_54
+  - first:
+      213: 654680082769074766
+    second: download (1)_55
+  - first:
+      213: 5164529256866938305
+    second: download (1)_56
+  - first:
+      213: 7184381879557163280
+    second: download (1)_57
+  - first:
+      213: -2584775133813363902
+    second: download (1)_58
+  - first:
+      213: 4763293837433662878
+    second: download (1)_59
+  - first:
+      213: 1796052581458146807
+    second: download (1)_60
+  - first:
+      213: 1966379660652656717
+    second: download (1)_61
+  - first:
+      213: -9001390698370048331
+    second: download (1)_62
+  - first:
+      213: 8486089472451231156
+    second: download (1)_63
+  - first:
+      213: 8007174277225592576
+    second: download (1)_64
+  - first:
+      213: 6239430777045452594
+    second: download (1)_65
+  - first:
+      213: 3780056335847644482
+    second: download (1)_66
+  - first:
+      213: 5817669768967227189
+    second: download (1)_67
+  - first:
+      213: 2961709651761050554
+    second: download (1)_68
+  - first:
+      213: 6844308693964427664
+    second: download (1)_69
+  - first:
+      213: 2559240973100588100
+    second: download (1)_70
+  - first:
+      213: 4422621215181563601
+    second: download (1)_71
+  - first:
+      213: -7173210711533563165
+    second: download (1)_72
+  - first:
+      213: 3240564371989997345
+    second: download (1)_73
+  - first:
+      213: 1836024334722547628
+    second: download (1)_74
+  - first:
+      213: -3608926931530496257
+    second: download (1)_75
+  - first:
+      213: 7435388759829426331
+    second: download (1)_76
+  - first:
+      213: 9088604295650881629
+    second: download (1)_77
+  - first:
+      213: 4074064571043122895
+    second: download (1)_78
+  - first:
+      213: -7849194636730613690
+    second: download (1)_79
+  - first:
+      213: -4751255801658581089
+    second: download (1)_80
+  - first:
+      213: -4506277003074668014
+    second: download (1)_81
+  - first:
+      213: 3926389254010226069
+    second: download (1)_82
+  - first:
+      213: -1691603969372054152
+    second: download (1)_83
+  - first:
+      213: 805193206607626333
+    second: download (1)_84
+  - first:
+      213: 5374130484198510510
+    second: download (1)_85
+  - first:
+      213: -498675857498001862
+    second: download (1)_86
+  - first:
+      213: -5650719661303667933
+    second: download (1)_87
+  - first:
+      213: -7132714649327760114
+    second: download (1)_88
+  - first:
+      213: 339677439514125615
+    second: download (1)_89
+  - first:
+      213: 4995250807204093936
+    second: download (1)_90
+  - first:
+      213: -1234532603058220210
+    second: download (1)_91
+  - first:
+      213: 7203388766140612839
+    second: download (1)_92
+  - first:
+      213: -7637461611084798763
+    second: download (1)_93
+  - first:
+      213: 7347924081475595030
+    second: download (1)_94
+  - first:
+      213: -158604237660567710
+    second: download (1)_95
+  - first:
+      213: -4570754123027992586
+    second: download (1)_96
+  - first:
+      213: 5739198738525944817
+    second: download (1)_97
+  - first:
+      213: -7358328503004133416
+    second: download (1)_98
+  - first:
+      213: -3369613419769406538
+    second: download (1)_99
+  - first:
+      213: 2175814993715268596
+    second: download (1)_100
+  - first:
+      213: 1822787067758006018
+    second: download (1)_101
+  - first:
+      213: 6454037794379156942
+    second: download (1)_102
+  - first:
+      213: 3986473293956505499
+    second: download (1)_103
+  - first:
+      213: -7110808037659637801
+    second: download (1)_104
+  - first:
+      213: -8410035275083106496
+    second: download (1)_105
+  - first:
+      213: -3574956305208505645
+    second: download (1)_106
+  - first:
+      213: -6291384653327260969
+    second: download (1)_107
+  - first:
+      213: -2826700640540653632
+    second: download (1)_108
+  - first:
+      213: -4719670478272727039
+    second: download (1)_109
+  - first:
+      213: 4309782719154632465
+    second: download (1)_110
+  - first:
+      213: -9200210529170703355
+    second: download (1)_111
+  - first:
+      213: 5324876145101646766
+    second: download (1)_112
+  - first:
+      213: 2233003037675327560
+    second: download (1)_113
+  - first:
+      213: -1284930965947686639
+    second: download (1)_114
+  - first:
+      213: 70091150812419392
+    second: download (1)_115
+  - first:
+      213: -6162450402173133735
+    second: download (1)_116
+  - first:
+      213: -2613337497424070194
+    second: download (1)_117
+  - first:
+      213: 5659114637754153244
+    second: download (1)_118
+  - first:
+      213: 1196238904593642260
+    second: download (1)_119
+  - first:
+      213: -5243682977520430463
+    second: download (1)_120
+  - first:
+      213: 5750401997383994994
+    second: download (1)_121
+  - first:
+      213: -4951904267553192788
+    second: download (1)_122
+  - first:
+      213: 2420977635712744060
+    second: download (1)_123
+  - first:
+      213: -9207070915159862518
+    second: download (1)_124
+  - first:
+      213: 249172811415348847
+    second: download (1)_125
+  - first:
+      213: -7213528993475915779
+    second: download (1)_126
+  - first:
+      213: 3301477224134441598
+    second: download (1)_127
+  - first:
+      213: -1829250692860784388
+    second: download (1)_128
+  - first:
+      213: 2477033277518939821
+    second: download (1)_129
+  - first:
+      213: 6544187212882780904
+    second: download (1)_130
+  - first:
+      213: -7760891308932120793
+    second: download (1)_131
+  - first:
+      213: -5748412047286772647
+    second: download (1)_132
+  - first:
+      213: -6035219694376073463
+    second: download (1)_133
+  - first:
+      213: 5729479756363220923
+    second: download (1)_134
+  - first:
+      213: 9113278634446210611
+    second: download (1)_135
+  - first:
+      213: 7295162301452669859
+    second: download (1)_136
+  - first:
+      213: 2687639859391054862
+    second: download (1)_137
+  - first:
+      213: 7970659227879201157
+    second: download (1)_138
+  - first:
+      213: 3343179833220765271
+    second: download (1)_139
+  - first:
+      213: 6310048254297525630
+    second: download (1)_140
+  - first:
+      213: -3942585287999149623
+    second: download (1)_141
+  - first:
+      213: -1780343680835891993
+    second: download (1)_142
+  - first:
+      213: -3443704112686596956
+    second: download (1)_143
+  - first:
+      213: 1368788588575902425
+    second: download (1)_144
+  - first:
+      213: 6050791170725369523
+    second: download (1)_145
+  - first:
+      213: 6984616214948411604
+    second: download (1)_146
+  - first:
+      213: 4187371878428482894
+    second: download (1)_147
+  - first:
+      213: 7464580679152372204
+    second: download (1)_148
+  - first:
+      213: -7337573120820442456
+    second: download (1)_149
+  - first:
+      213: 5111911043023317591
+    second: download (1)_150
+  - first:
+      213: 3946361770365918345
+    second: download (1)_151
+  - first:
+      213: -4030678221618736489
+    second: download (1)_152
+  - first:
+      213: 4288955661893068799
+    second: download (1)_153
+  - first:
+      213: 6944288775661011215
+    second: download (1)_154
+  - first:
+      213: 5387797548607266308
+    second: download (1)_155
+  - first:
+      213: -8691902699126599035
+    second: download (1)_156
+  - first:
+      213: 7952234319803855251
+    second: download (1)_157
+  - first:
+      213: 8394167279597937904
+    second: download (1)_158
+  - first:
+      213: -3751871327136542626
+    second: download (1)_159
+  - first:
+      213: -7267613252995922006
+    second: download (1)_160
+  - first:
+      213: 2258519142647630333
+    second: download (1)_161
+  - first:
+      213: -2899041435155369983
+    second: download (1)_162
+  - first:
+      213: 4310150376851420263
+    second: download (1)_163
+  - first:
+      213: 3788368796735329279
+    second: download (1)_164
+  - first:
+      213: 3174732715037664459
+    second: download (1)_165
+  - first:
+      213: 3556772993556379364
+    second: download (1)_166
+  - first:
+      213: 2376255351397475140
+    second: download (1)_167
+  - first:
+      213: 955680756243777094
+    second: download (1)_168
+  - first:
+      213: 5406749101236037157
+    second: download (1)_169
+  - first:
+      213: -7492801068306935618
+    second: download (1)_170
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 250
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: download (1)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a208157b3f0711e0800000000000000
+      internalID: -2227294742669426013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: download (1)_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 710ac4c7a9f1ca880800000000000000
+      internalID: -8598462840186298345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: download (1)_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32cb8da722179ad80800000000000000
+      internalID: -8238929650393760733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: download (1)_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79712c96dc3b91250800000000000000
+      internalID: 5915957280351852439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: download (1)_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ced6f9abaea3a9490800000000000000
+      internalID: -7738808229855007252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: download (1)_5
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46264e75bddd5cbf0800000000000000
+      internalID: -304593465635478940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7fc668fc4c9ea3b4c9da9d6a217c640d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":2.0},"gridSpriteSize":{"x":512.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      download (1)_0: -2227294742669426013
+      download (1)_1: -8598462840186298345
+      download (1)_2: -8238929650393760733
+      download (1)_3: 5915957280351852439
+      download (1)_4: -7738808229855007252
+      download (1)_5: -304593465635478940
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
