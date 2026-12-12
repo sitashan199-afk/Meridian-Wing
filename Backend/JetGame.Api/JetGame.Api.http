@@ -1,0 +1,25 @@
+POST https://localhost:7265/api/players/register
+Content-Type: application/json
+
+{
+  "username": "testpilot",
+  "password": "JetGame-Test-123",
+  "confirmPassword": "JetGame-Test-123"
+}
+###
+
+POST https://localhost:7265/api/players/login
+Content-Type: application/json
+
+{
+  "username": "testpilot",
+  "password": "JetGame-Test-123"
+}
+
+###
+
+PUT https://localhost:7265/api/players/score
+Content-Type: application/json
+Cookie: JetGame.Session=CfDJ8OzNpBRXvO5Gr5FVcLRMBj7Ri6ms5sJcJ85G2_e8khmdi34EBT6MPtPbF9jOs0bBW7KXM0emVbbvXwbRr9LPrZHw_visHw0QrbYjGZZPKfhiDzKk0rm2ZXWcjvwOMfsm4hMqfsfi27fwQk4gVcbLR5wYyUwkik1r2tXUtbqL-5-nD8HyQoSjcyJjcREeb_WPeL688dEw2h6B2O_xVFzNGuWuUPl-Pw04XKCg5AaBcsrGOmbiatsKBYul4aENocQAPz1ladMTnfJhkFv82M8khE_k6RDOQjB-tIPSPnWdjS9hcd5wivmWkNrDiLZxwmSbe9cMTrMeo82N7fNKFNsmMYhftAEAepOf9rVohsCYyA1w-uL4JgjwNCJsLK8QxkF6mA
+
+{"score":50}
