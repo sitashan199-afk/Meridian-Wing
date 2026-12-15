@@ -1,0 +1,39 @@
+USE [master];
+GO
+
+IF DB_ID(N'JetGameDb') IS NULL
+BEGIN
+    CREATE DATABASE [JetGameDb];
+END;
+GO
+USE [JetGameDb]
+GO
+/****** Object:  Table [dbo].[Players]    Script Date: 12/16/2026 12:39:06 AM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[Players](
+	[PlayerId] [int] IDENTITY(1,1) NOT NULL,
+	[Username] [nvarchar](50) NOT NULL,
+	[PasswordHash] [nvarchar](255) NOT NULL,
+	[LastScore] [int] NOT NULL,
+	[MaxScore] [int] NOT NULL,
+PRIMARY KEY CLUSTERED 
+(
+	[PlayerId] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY],
+UNIQUE NONCLUSTERED 
+(
+	[Username] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+ALTER TABLE [dbo].[Players] ADD  DEFAULT ((0)) FOR [LastScore]
+GO
+ALTER TABLE [dbo].[Players] ADD  DEFAULT ((0)) FOR [MaxScore]
+GO
+ALTER TABLE [dbo].[Players]  WITH CHECK ADD  CONSTRAINT [CK_Players_Scores] CHECK  (([LastScore]>=(0) AND [MaxScore]>=[LastScore]))
+GO
+ALTER TABLE [dbo].[Players] CHECK CONSTRAINT [CK_Players_Scores]
+GO
